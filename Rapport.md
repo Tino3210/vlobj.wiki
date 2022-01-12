@@ -22,5 +22,23 @@ x =) 0;
 x+_+;
 x-_-
 ```
+
+#### Les formes
+Le vlobj permet de créer deux formes, le cube et la pyramide. Les mot clefs sont "Square(arguments)" et "Pyramid(arguments)". Voici les arguments, la position (x,y,z), la taille et le nom d'une couleur. Si le dernier argument n'est pas renseigner la frome n'aura pas de couleur.
+
+```vlobj
+Square(1,1,1,2,'bleu'); #Cube positionner en (1,1,1) de taille 2 et de couleur bleu
+Pyramid(5,5,5,1) #Pyramide positionner en (5,5,5) de taille 1 et sans couleur
+```
+
+Il est possible aussi de créer une forme aléatoirement. Avec le symbole "xS(arguments)", une forme aléatoire entre le cube et la pyramide est créer. Les arguments restes les même que précédemment.
+
+```vlobj
+xS(2, 4, 5, 2, 'red')
+```
+
+#### Les tests
+Il est possible d'effectuer un test et donc de réaliser une partie de code ou une autre. Le symbole équivalent au "if" est ":/" et le "else" reste le même. Les conditions possible sont "==", ">" et "<".
+
 ## Résultats obtenus
 ## Conclusion
