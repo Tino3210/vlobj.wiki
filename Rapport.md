@@ -40,5 +40,14 @@ xS(2, 4, 5, 2, 'red')
 #### Les tests
 Il est possible d'effectuer un test et donc de réaliser une partie de code ou une autre. Le symbole équivalent au "if" est ":/" et le "else" reste le même. Les conditions possible sont "==", ">" et "<".
 
+```vlobj
+:/(2 == 2):(
+   xS(2,2,2,5)
+):else:(
+  Square(1,1,1,2,'bleu')
+:)
+
+```
+
 ## Résultats obtenus
 ## Conclusion
