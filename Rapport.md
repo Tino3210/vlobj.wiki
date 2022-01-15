@@ -258,7 +258,7 @@ Tout d'abord on va choisir un booléen aléatoire pour savoir si le programme va
 
 ## 4. Résultats obtenus
 
-Voici, trois résultats obtenus. Le premier un test simple qui permet de contrôler le fonctionnement des formes. Le deuxième montre la détection d'erreur. Le dernier est un test avec toutes les fonctionnalités du vlobj. Bien évidemment, nous avons réalisé des tests pour chaque fonctionnalité séparée en petites parties qui sont dans le projet. Cependant cela prend beaucoup de place si chaque test est monté dans le rapport. Chaque test ne présente aucun problème seulement le fichier "inpu7.vlobj" qui est un test contenant des erreurs voulues pour vérifier leurs captations.
+Voici, trois résultats obtenus. Le premier un test simple qui permet de contrôler le fonctionnement des formes. Le deuxième montre la détection d'erreur. Le dernier est un test avec toutes les fonctionnalités du vlobj. Bien évidemment, nous avons réalisé des tests pour chaque fonctionnalité séparée en petites parties qui sont dans le projet. Cependant cela prend beaucoup de place si chaque test est monté dans le rapport. Chaque test ne présente aucun problème seulement le fichier "error.vlobj" qui est un test contenant des erreurs voulues pour vérifier leurs captations.
 
 ### 4.1 Les formes
 Voici, un exemple très simple avec une forme qui est un cube de position (1, 2, 3) et de taille 4 avec une couleur bleue et une pyramide de position (10, 0, 0) et de taille 2 avec aucune couleur.
@@ -360,8 +360,8 @@ ERROR : Assignation must be integer !!
 ERROR : An attribute of Pyramid expect to be an int but it's a string !!
 ```
 
-### 4.3 10'000 formes
-Un *stress* test a été effectué en créant 10'000 objets via une boucle. Les formes ont été générées aléatoirement, leur taille et position aussi. En fonction de la position de la forme, une couleur différente est appliquée.
+### 4.3 100'000 formes
+Un *stress* test a été effectué en créant 100'000 objets via une boucle. Les formes ont été générées aléatoirement, leur taille et position aussi. En fonction de la position de la forme, une couleur différente est appliquée.
 
 ```vlobj
 Color('bleu', 0, 0, 255);
@@ -370,7 +370,7 @@ Color('vert', 0, 255, 0);
 Color('rose',235, 52, 210);
 
 i =) 0;
-^^(i < 10000) :(
+^^(i < 100000) :(
     x =) xD(-200,200);
     y =) xD(-200,200);
     z =) xD(-200,200);
@@ -405,8 +405,12 @@ Après quelques minutes de compilation, le fichier *.obj* et *.mtl* ont été cr
 
 Cet exemple final montre bien les possibilités du vlobj et de la réussite du compilateur.
 
-## 5. Conclusion
+## 5. Bugs connus
+Il reste un warnning de deux conflits de "Shiit/Reduce". Nous n’avons pas réussi à les résoudre ou ne plus les afficher.
+
+## 6. Conclusion
 En conclusion de ce projet du cours compilateur, grâce à une bonne cohésion du groupe et de notre analyse de projet, nous sommes arrivés à un projet respectant le cahier des charges et les contraintes de la donnée.
 
-
-
+## 7. Bibliographie
+[1] Objet 3D (format de fichier), Wikipédia, https://fr.wikipedia.org/wiki/Objet_3D_(format_de_fichier)
+[2] Material Template Library, Wikipédia, https://fr.wikipedia.org/wiki/Material_Template_Library
