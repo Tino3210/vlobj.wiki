@@ -38,7 +38,7 @@ Vous pouvez compiler votre fichier **.vlobj** avec la commande :
 > Exécuter a la racine du projet
 
 ```
-user> python .\compilateurVLOBJ.py .\input\input1.vlobj
+user> python .\compilateurVLOBJ.py .\exemple\shapes.vlobj
 ```
 
 Cela vous créer deux fichiers **.obj** (les objets) et **.mtl** (les couleurs).
